@@ -1,0 +1,531 @@
+
+/* THIS PART HAS TO DO WITH THE HEAD PART */
+
+@media screen and (max-width:950) {
+
+
+
+
+
+  
+  
+}
+.big-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: white;
+  border-radius: 50px;
+  padding: 10px 20px;
+  width: 90%;
+  max-width: 600px;
+  margin: auto;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  flex-wrap: wrap;
+  margin-bottom: 100px;
+  margin-top: 100px;
+}
+
+.icon{
+  background: rgb(191, 97, 97);
+  border-radius: 50%;
+  padding: 8px;
+}
+
+.icon:hover{
+   transition-property: background;
+  transition-duration: 3s;
+  transition-delay:2s ;
+  background: red;
+}
+
+
+.tags {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  flex: 1;
+}
+
+.tag {
+  /* background-color: #ffffff; */
+  padding: 8px 16px;
+  border-radius: 30px;
+  font-size: 14px;
+  cursor: pointer;
+  /* transition: background-color 0.3s ease; */
+  white-space: normal;
+}
+
+.tag.large {
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.tag:hover {
+  background-color: whitesmoke;
+}
+
+.search-icon {
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* .tag .small{
+  margin: ;
+} */
+
+/* .small{
+  white-space: nowrap;
+} */
+
+
+
+/*  this is the css for the new drop down we did in the class */
+
+section a{
+  text-decoration: none;
+  color: black;
+  padding: 5px;
+  margin-left: 30px;
+}
+h1,h2{
+  margin-left: 30px;
+}
+
+#dropdown_item1 div{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr ifr;
+  grid-template-rows: 1fr 1fr 1fr 1fr;
+  column-gap: 15px;
+  row-gap: 15px;
+}
+
+.dropdown-menu .dropdown-item:nth-child(1),
+.dropdown-menu .dropdown-item:nth-child(2),
+.dropdown-menu .dropdown-item:nth-child(3),
+.dropdown-menu .dropdown-item:nth-child(4){
+  display: none;
+  background: whitesmoke;
+  /* height: 350px; */
+}
+
+.item1:hover~.dropdown-menu .dropdown-item:nth-child(1),
+.item2:hover~.dropdown-menu .dropdown-item:nth-child(2),
+.item3:hover~.dropdown-menu .dropdown-item:nth-child(3),
+.item4:hover~.dropdown-menu .dropdown-item:nth-child(4){
+ grid-template-columns: 1fr 1fr 1fr 1fr ;
+  display: grid;
+  /* column-gap: 1dvi; */
+  row-gap: 10px;
+}
+.dropdown-menu .dropdown-item:nth-child(1)
+.dropdown-menu .dropdown-item:nth-child(2)
+.dropdown-menu .dropdown-item:nth-child(3)
+.dropdown-menu .dropdown-item:nth-child(4){
+ height: auto;
+}
+
+
+
+/* this part has to do with the top top part */
+
+.big_curve {
+  display: flex;
+  /* align-items: center; */
+  position: relative;
+  
+
+
+}
+
+.big_curve p {
+  margin: 0;
+  padding: 5px 10px;
+  font-size: 16px;
+
+}
+
+.big_curve img.size {
+  width: 80px; /* adjust image size */
+  height: auto;
+}
+
+.big_curve .iconn {
+  margin-left: auto; /* pushes search icon to far right */
+}
+
+.search-icon {
+  font-size: 18px;
+  color: #333;
+}
+
+.jump{
+  display: flex;
+  margin-left: 400px;
+  gap: 20px;
+}
+
+.jump_2{
+  display: flex;
+  margin-left: 260px;
+  gap: 20px;
+}
+
+#equal{
+  display: none;
+  position: absolute;  
+  top: 100%;           
+  right: 10px;         
+  width: 200px;
+  padding: 20px;
+  border: 2px solid #aaa;
+  border-radius: 10px;
+  background-color: whitesmoke;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  z-index: 999;
+}
+
+
+ /* .iconn:hover + #equal {
+  display: block;
+}
+ */
+
+
+
+
+
+.block{
+  display: grid;
+   background: white;
+   grid-template-columns: 1fr 1fr 1fr 1fr ;;
+   column-gap: 15px;
+   row-gap: 15px;
+   padding: 5px;
+ 
+ }
+
+ /* .block.picture{
+  width: 20%;
+  height: 10%;                  
+  object-fit: cover;    
+  border-radius: 8px;
+ } */
+
+ .block img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+}
+
+ .block.picture1{
+
+ 
+  width: 10%;
+  height: 40px;
+
+ }
+
+ .block.picture2{
+
+ 
+  width: 10%;
+  height: 40px;
+
+ }
+
+ .block.picture3{
+
+ 
+  width: 10%;
+  height: 40px;
+
+ }
+
+ .block.picture4{
+
+ 
+  width: 10%;
+  height: 40px;
+
+ }
+
+ .block.picture5{
+
+ 
+  width: 10%;
+  height: 40px;
+
+ }
+ .block.picture6{
+
+ 
+  width: 10%;
+  height: 40px;
+
+ }
+/* this is the css for the grid format we would be brin on  */
+ .gridd{
+  display: grid;
+   background: whitesmoke;
+   background-color: whitesmoke;
+   grid-template-columns: 1fr 1fr 1fr ;
+   grid-template-rows: 1fr 1fr 1fr 1fr ;
+   column-gap: 20px;
+   row-gap: 20px;
+   margin: 15px;
+   margin-left: 30px;
+ 
+ }
+
+ /*  this is the heading for the forter section  */
+ .head1{
+  margin-left: 30px;
+ }
+
+ /* this would be for the second grid which is under the onces tht ashows locations and i will be naming it grid two */
+
+ .grid2{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr ;
+  grid-template-rows: 1fr 1fr 1fr 1fr ;
+  column-gap: 20px;
+  row-gap: 20px;
+  background-color: white;
+  background: whitesmoke;
+  margin: 10px;
+  margin-top: 80px;
+  margin-bottom: 80px;
+  margin-left: 30px;
+
+
+ }
+ 
+
+ /* this is  for the removal of the spacing that is in the paragraph that is under the grid title  */
+ .item, .small { 
+  margin: 0;
+}
+
+.small{
+  color:gray;
+}
+.small:hover{
+  color: rgb(36, 34, 34) ;
+}
+
+/*  this is the last part of the code */
+#last{
+  margin-left: 20px;
+  margin-bottom: 20px;
+  text-align: center;
+  margin-top: 20px;
+
+  display: flex;
+
+
+}
+
+
+/* this is for adding colour to the whole fotter section */
+
+
+#new{
+
+ 
+  background-color: whitesmoke;
+  background: whitesmoke;
+  padding: 20px;
+  border-radius: 15px;
+
+}
+/* this is  for making the heading to be at the top  */
+.sub-head{
+  display: flex;
+}
+
+.grid3{
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr  ;
+  grid-template-rows: 1fr 1fr 1fr  ;
+  display: grid;
+  column-gap: 200px;
+  row-gap: 40px;
+
+}
+.grid3_1{
+  display: none;
+}
+/* below contain the part stlye of which when you hover on it wi sow a particular content for */
+.sub-head2{
+  position: relative;
+}
+.sub-head2:hover .grid3_1{
+  display: block;
+  /* grid-template-columns: 1fr 1fr 1fr ;
+  grid-template-rows: 1fr 1fr 1fr 1fr ; */
+  position: absolute;
+  /* z-index: 1; */
+  background:whitesmoke;
+  margin-top: 5px;
+  margin-left: 10px;
+  padding: 4px;
+  
+
+}
+
+.grid4{
+
+ grid-template-columns: 1fr 1fr 1fr    ;
+  grid-template-rows: 1fr 1fr 1fr  ;
+  display: grid;
+  column-gap: 200px;
+  row-gap: 40px;
+
+}
+
+.grid4_1
+{
+ display: none;
+}
+
+.sub-head3:hover .grid4_1{
+  display: block;
+  position: absolute;
+  z-index: 1;
+  background:whitesmoke;
+  margin-top: 5px;
+  margin-left: 10px;
+  padding: 4px;
+  
+
+}
+
+.small{
+  white-space: nowrap;
+}
+.sub-head3{
+  position: relative;
+}
+
+
+
+
+.head1 .sub-head  p{
+  
+  display: inline-block;
+}
+
+footer{
+  background: whitesmoke;
+  background-color: whitesmoke;
+}
+
+/* .footer-bottom-right{
+  display: flex;
+  gap: 16px;
+  justify-content: flex-end;
+  white-space: nowrap;
+  top: 0px;
+} */
+
+.Check {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  /* background-color: #f7f7f7; optional for visibility */
+}
+
+.Check-last {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.Check-last p {
+  margin: 0;
+}
+
+
+
+
+ /* this is for adjesting the thickness of the words */
+/* 
+ .block.adjust1 p {
+  font-weight: 300;
+ } */
+
+
+ .picture {
+    position: relative; /* This is crucial for positioning the icon */
+    overflow: hidden; /* Ensures the image transformation doesn't overflow the container */
+}
+
+.picture img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.picture img:hover {
+    transform: scale(1.00);
+}
+
+.love-icon {
+    position: absolute;
+    top: 10px; /* Adjust the top position as needed */
+    right: 10px; /* Adjust the right position as needed */
+    color: white; /* Color of the heart icon */
+    font-size: 24px; /* Size of the heart icon */
+    text-shadow: 0 0 5px rgba(0, 0, 0, 0.5); /* Optional: Adds a shadow for better visibility */
+    cursor: pointer;
+}
+
+.love-icon:hover {
+    color: red; /* Changes the color to red on hover */
+}
+
+.picture {
+    position: relative; 
+    overflow: hidden; 
+}
+
+.image-wrapper {
+    transition: transform 0.3s ease; /* Apply the transition to the wrapper */
+}
+
+.picture:hover .image-wrapper {
+    transform: scale(1.05); /* Scales the wrapper, not the image */
+}
+
+.picture img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+}
+
+.love-icon {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    color: white;
+    font-size: 24px;
+    text-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+    z-index: 10; /* Ensures the icon is always on top */
+    transition: color 0.3s ease;
+}
+
+.love-icon:hover {
+    color: red;
+}

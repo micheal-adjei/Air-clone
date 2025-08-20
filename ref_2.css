@@ -1,0 +1,452 @@
+
+ body{
+  margin-left: 50px;
+  margin-right: 50px;
+ }
+
+.top{
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.link{
+  gap: 30px;
+  display: flex;
+  
+}
+.link a{
+  position: relative;
+}
+
+.all_image{
+  display: flex;
+}
+
+.image_1 img {
+  height: 409px;
+  width: 655px;
+  border-radius: 15px 0px 0px 0px;
+}
+
+.image_2 img{
+  height:200px;
+  width: 300px;
+  border-radius: 15px 0px 0px 0px;
+  
+}
+
+.image_2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  position: absolute;
+  left: 720px;
+  row-gap: 10px;
+  column-gap: 10px;
+  
+}
+
+.inside_1 .inside_2{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.under_1 div{
+  display: inline-block ;
+  margin-top: 10px;
+  padding-top: 2px;
+  padding-bottom: 6px;
+   vertical-align: middle;
+}
+
+.under_1 img{
+  width: 50px; /* Adjust this to change the size of the image */
+  height: 50px; /* This must be the same as the width for a perfect circle */
+  border-radius: 50%; /* This is the key to making it a circle */
+  object-fit: cover; /* This makes sure the image fills the circle without distortion */
+  margin-right: 10px; /* Optional: adds space between the image and the text */
+}
+
+.under_2{
+  padding-top: 10px;
+  padding-bottom: 20px;
+  display: block;
+}
+.under_2 .inside_3{
+  display: flex;
+  /* align-items: center; */
+  gap: 10px;
+}
+.inside_3{
+  margin-bottom: 25px;
+   display: inline-block ;
+  margin-top: 10px;
+  padding-top: 2px;
+  padding-bottom: 6px;
+   vertical-align: middle;
+}
+
+.under_3{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.btn{
+  background-color: whitesmoke;
+  border: none;
+  color: black;
+  text-decoration: none;
+  opacity: 1;
+
+ 
+  margin: 4px 2px;
+  cursor: pointer;
+}
+
+
+     .calendar{
+        display: flex;
+        margin-top: 40px;
+        margin-bottom: 30px;
+        /* justify-content: center; */
+        gap: 5%;
+        margin-left: 0px;
+      }
+
+      .flatpickr-calendar {
+          box-shadow: none;
+          border: none;
+      }
+
+
+      .flatpickr-calendar {
+    background: #f8f8f8;
+    /* border-radius: 8px; */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Change the color of the selected date */
+.flatpickr-day.selected {
+    background: black; /* A nice blue */
+    /* border-color: #4a90e2; */
+    color: white;
+}
+
+/* Change the color of the hover effect */
+.flatpickr-day.selected:hover {
+    background: whitesmoke;
+    border-color: black;
+}
+
+.Testimony{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.inside_4{
+  
+  display: flex;
+  align-items: center; 
+}
+
+.inside_4 img{
+  width: 50px; /* Adjust this to change the size of the image */
+  height: 50px; /* This must be the same as the width for a perfect circle */
+  border-radius: 50%; /* This is the key to making it a circle */
+  object-fit: cover; /* This makes sure the image fills the circle without distortion */
+  margin-right: 10px; /* Optional: adds space between the image and the text */
+}
+
+  .map-container {
+    /* Centers the container horizontally */
+    margin: 0 auto;
+    /* Sets the maximum width of the container */
+    max-width: 900px; 
+  }
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+/* the footer section begins here */
+
+#new{
+
+ 
+  background-color: whitesmoke;
+  background: whitesmoke;
+  padding: 20px;
+  border-radius: 15px;
+
+}
+/* this is  for making the heading to be at the top  */
+.sub-head{
+  display: flex;
+}
+
+.grid3{
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr  ;
+  grid-template-rows: 1fr 1fr 1fr  ;
+  display: grid;
+  column-gap: 200px;
+  row-gap: 40px;
+
+}
+.grid3_1{
+  display: none;
+}
+/* below contain the part stlye of which when you hover on it wi sow a particular content for */
+.sub-head2{
+  position: relative;
+}
+.sub-head2:hover .grid3_1{
+  display: block;
+  /* grid-template-columns: 1fr 1fr 1fr ;
+  grid-template-rows: 1fr 1fr 1fr 1fr ; */
+  position: absolute;
+  /* z-index: 1; */
+  background:whitesmoke;
+  margin-top: 5px;
+  margin-left: 10px;
+  padding: 4px;
+  
+
+}
+
+.grid4{
+
+ grid-template-columns: 1fr 1fr 1fr    ;
+  grid-template-rows: 1fr 1fr 1fr  ;
+  display: grid;
+  column-gap: 200px;
+  row-gap: 40px;
+
+}
+
+.grid4_1
+{
+ display: none;
+}
+
+.sub-head3:hover .grid4_1{
+  display: block;
+  position: absolute;
+  z-index: 1;
+  background:whitesmoke;
+  margin-top: 5px;
+  margin-left: 10px;
+  padding: 4px;
+  
+
+}
+
+.small{
+  white-space: nowrap;
+}
+.sub-head3{
+  position: relative;
+}
+
+
+
+
+.head1 .sub-head  p{
+  
+  display: inline-block;
+}
+
+footer{
+  background: whitesmoke;
+  background-color: whitesmoke;
+}
+
+/* .footer-bottom-right{
+  display: flex;
+  gap: 16px;
+  justify-content: flex-end;
+  white-space: nowrap;
+  top: 0px;
+} */
+
+.Check {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  /* background-color: #f7f7f7; optional for visibility */
+}
+
+.Check-last {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.Check-last p {
+  margin: 0;
+}
+
+ .grid2{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr ;
+  grid-template-rows: 1fr 1fr 1fr 1fr ;
+  column-gap: 20px;
+  row-gap: 20px;
+  background-color: white;
+  background: whitesmoke;
+  margin: 10px;
+  margin-top: 80px;
+  margin-bottom: 80px;
+  margin-left: 30px;
+
+
+ }
+
+         /* The main contact card container */
+        .contact_card {
+            background-color: white;
+            border-radius: 1.5rem; /* 24px */
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            max-width: 448px; /* equivalent to max-w-sm in Tailwind */
+            width: 100%;
+            padding: 2rem; /* 32px */
+            margin-top: 30px;
+            margin-bottom: 30px;
+            margin-left: 100px;
+        }
+
+        /* "Meet your host" heading */
+        .contact_card h2 {
+            font-size: 1.25rem; /* 20px */
+            font-weight: 600;
+            color: #1f2937;
+            margin-bottom: 1.5rem; /* 24px */
+        }
+
+        /* Main content section (image and stats) */
+        .contact_card .profile-section {
+            display: flex;
+            align-items: center;
+            gap: 1.0rem; /* 24px */
+        }
+
+        /* Profile image container */
+        .contact_card .profile-image-container {
+            position: relative;
+        }
+
+        /* Profile image styling */
+        .contact_card .profile-image {
+            width: 8rem; /* 128px */
+            height: 8rem; /* 128px */
+            border-radius: 9999px; /* full rounded */
+            object-fit: cover;
+            border: 4px solid white;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+
+        /* Superhost badge */
+        .contact_card .superhost-badge {
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            padding: 0.5rem; /* 8px */
+            background-color: #ec4899; /* pink-500 */
+            border-radius: 9999px;
+            color: white;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Stats container */
+        .contact_card .stats-container {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem; /* 16px */
+        }
+        
+        /* Stats title (e.g., 393, 4.88) */
+        .contact_card .stats-title {
+            font-size: 1.5rem; /* 24px */
+            font-weight: 700;
+            color: #1f2937;
+            display: flex;
+            align-items: center;
+        }
+
+        /* Stats label (e.g., Reviews, Rating) */
+        .contact_card .stats-label {
+            font-size: 0.875rem; /* 14px */
+            color: #6b7280;
+        }
+
+        /* Divider lines */
+        .contact_card .divider {
+            width: 100%;
+            border-top: 1px solid #e5e7eb;
+        }
+
+        /* "Superhost" text below the card */
+        .contact_card .superhost-text {
+            color: #6b7280;
+            font-size: 0.875rem;
+            margin-top: 1rem;
+            display: flex;
+            align-items: center;
+        }
+
+        /* SVG icons */
+        .contact_card .icon {
+            width: 1rem; /* 16px */
+            height: 1rem; /* 16px */
+        }
+        
+        .contact_card .star-icon {
+            color: #fcd34d; /* yellow-400 */
+            width: 1.25rem; /* 20px */
+            height: 1.25rem;
+            margin-left: 0.25rem; /* 4px */
+        }
+
+        /* Mobile responsiveness adjustments */
+        @media (max-width: 600px) {
+            .contact_card .profile-section {
+                flex-direction: column;
+                text-align: center;
+            }
+            .contact_card h2 {
+                text-align: center;
+            }
+            .contact_card .superhost-text {
+                justify-content: center;
+            }
+        }
+
+
+
+
+ /* this is for adjesting the thickness of the words */
+/* 
+ .block.adjust1 p {
+  font-weight: 300;
+ } */
